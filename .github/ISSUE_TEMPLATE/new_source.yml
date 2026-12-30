@@ -1,0 +1,30 @@
+name: New job feed format
+description: Request or propose a parser for another public job feed
+labels: [enhancement, new-source]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: System
+      placeholder: Workable, SmartRecruiters, Recruitee...
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to the vendor's public documentation for the feed
+      description: Only feeds that the vendor documents for public, unauthenticated use can be supported
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: A sample record
+      description: One record from the feed, with company and personal details replaced
+      render: json
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would be willing to write the parser

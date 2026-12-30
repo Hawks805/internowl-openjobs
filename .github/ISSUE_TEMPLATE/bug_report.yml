@@ -1,0 +1,65 @@
+name: Bug report
+description: Something parses, classifies or exports incorrectly, or crashes
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. The single most useful thing
+        you can include is the smallest input that shows the problem.
+        Please replace anything private before pasting.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `openjobs --version`, or the version in your package.json
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Greenhouse parser
+        - Lever parser
+        - Ashby parser
+        - schema.org parser
+        - Generic parser
+        - Salary or currency
+        - Location
+        - Workplace, employment type or internship classification
+        - Dates or expiry
+        - Duplicate detection
+        - Validation
+        - Export (JSON or CSV)
+        - Command line
+        - Fetching
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Input
+      description: The record, string or command that goes wrong
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What you got
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Node.js version and operating system
+      placeholder: Node 22.18, Ubuntu 24.04
