@@ -64,12 +64,17 @@ listings[0];
 
 ## Install
 
-The package is not on the npm registry yet. Install the tarball attached to
-the latest release:
+The package is not on the npm registry yet. Download the tarball attached to
+the latest release and install it:
 
 ```sh
-npm install https://github.com/Hawks805/internowl-openjobs/releases/download/v0.1.0/internowl-openjobs-0.1.0.tgz
+curl -LO https://github.com/Hawks805/internowl-openjobs/releases/download/v0.1.0/internowl-openjobs-0.1.0.tgz
+npm install ./internowl-openjobs-0.1.0.tgz
 ```
+
+`SHA256SUMS.txt` on the release page holds the tarball's checksum. Recent
+versions of npm refuse to install straight from a URL unless you pass
+`--allow-remote=all`, which is why the download is a separate step.
 
 Or build from source:
 

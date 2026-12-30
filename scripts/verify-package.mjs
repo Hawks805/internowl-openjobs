@@ -89,10 +89,19 @@ export const min: number | null | undefined = salary?.min;`,
   run(npx, ['tsc', '-p', 'tsconfig.json'], project);
   console.log('types ok');
 
-  const version = run(npx, ['openjobs', '--version'], project).trim();
+  const version = run(npx, ['--no-install', 'openjobs', '--version'], project).trim();
   const csv = run(
     npx,
-    ['openjobs', 'process', 'jobs.json', '--format', 'csv', '--columns', 'title,city,salary_min'],
+    [
+      '--no-install',
+      'openjobs',
+      'process',
+      'jobs.json',
+      '--format',
+      'csv',
+      '--columns',
+      'title,city,salary_min',
+    ],
     project,
   );
   if (!csv.includes('Marketing Intern,Austin,20')) throw new Error(`unexpected CLI output: ${csv}`);

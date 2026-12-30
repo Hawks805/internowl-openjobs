@@ -1,8 +1,12 @@
 # Command-line reference
 
 Installing the package adds an `openjobs` command (also available as
-`internowl-openjobs`). Without installing, run it through `npx` from a
-project that has the package, or with `node dist/cli.cjs` from a clone.
+`internowl-openjobs`). From a project that has the package, run it with
+`npx --no-install openjobs`; from a clone, with `node dist/cli.cjs`.
+
+An unrelated package on the npm registry is also called `openjobs`. Plain
+`npx openjobs` downloads and runs that one if this package is not installed
+in the current project, so keep `--no-install`.
 
 ```
 openjobs process [files...] [options]

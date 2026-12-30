@@ -133,9 +133,13 @@ CSV into a database rather than a spreadsheet, turn it off with
 
 ## `openjobs: command not found`
 
-The command exists only where the package is installed. Inside a project use
-`npx openjobs`. From a clone of this repository, run `npm run build` and then
-`node dist/cli.cjs`.
+The command exists only where the package is installed. Inside a project
+that has it, use `npx --no-install openjobs`. From a clone of this
+repository, run `npm run build` and then `node dist/cli.cjs`.
+
+Keep the `--no-install` flag. An unrelated package on the npm registry is
+also called `openjobs`, and plain `npx openjobs` downloads and runs that one
+when this package is not installed in the current project.
 
 ## `RateLimitError` from `fetchBoard`
 
