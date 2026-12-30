@@ -1,0 +1,86 @@
+{
+  "jobs": [
+    {
+      "id": 7000001,
+      "internal_job_id": 5000001,
+      "title": "Software Engineering Intern (Summer 2027)",
+      "updated_at": "2026-11-18T09:15:00-05:00",
+      "first_published": "2026-11-02T10:00:00-05:00",
+      "application_deadline": null,
+      "requisition_id": "R-1001",
+      "location": { "name": "Boston, MA" },
+      "absolute_url": "https://boards.greenhouse.io/examplerobotics/jobs/7000001?gh_src=abc123",
+      "language": "en",
+      "company_name": "Example Robotics, Inc.",
+      "metadata": [
+        { "id": 1, "name": "Employment Type", "value_type": "single_select", "value": "Intern" },
+        { "id": 2, "name": "Workplace Type", "value_type": "single_select", "value": "Hybrid" }
+      ],
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Example Robotics builds warehouse robots.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;What you&#39;ll do&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Write and test control software&lt;/li&gt;&lt;li&gt;Pair with a mentor every week&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;You are currently enrolled in a bachelor&#39;s degree program. This 12-week internship runs in summer 2027. Apply by January 15, 2027.&lt;/p&gt;",
+      "departments": [{ "id": 11, "name": "Engineering", "parent_id": null, "child_ids": [] }],
+      "offices": [
+        {
+          "id": 21,
+          "name": "Boston HQ",
+          "location": "Boston, Massachusetts, United States",
+          "parent_id": null,
+          "child_ids": []
+        }
+      ],
+      "pay_input_ranges": [
+        {
+          "min_cents": 3800,
+          "max_cents": 4600,
+          "currency_type": "USD",
+          "title": "Hourly Rate",
+          "blurb": "<p>Paid hourly</p>"
+        }
+      ]
+    },
+    {
+      "id": 7000002,
+      "internal_job_id": 5000002,
+      "title": "Senior Mechanical Engineer",
+      "updated_at": "2026-12-01T14:30:00-05:00",
+      "first_published": "2026-10-20T08:00:00-04:00",
+      "application_deadline": "2027-02-28",
+      "requisition_id": null,
+      "location": { "name": "Pittsburgh, PA" },
+      "absolute_url": "https://careers.example-robotics.test/jobs?gh_jid=7000002&utm_source=newsletter",
+      "language": "en",
+      "company_name": "Example Robotics, Inc.",
+      "metadata": null,
+      "content": "&lt;p&gt;Design actuators and housings for our next platform. This role is on-site five days a week.&lt;/p&gt;&lt;p&gt;We offer a 401(k) match and equity.&lt;/p&gt;",
+      "departments": [{ "id": 12, "name": "Hardware", "parent_id": null, "child_ids": [] }],
+      "offices": [],
+      "pay_input_ranges": [
+        {
+          "min_cents": 13500000,
+          "max_cents": 17000000,
+          "currency_type": "USD",
+          "title": "Annual Base Salary Range",
+          "blurb": ""
+        }
+      ]
+    },
+    {
+      "id": 7000003,
+      "internal_job_id": 5000003,
+      "title": "Customer Support Specialist",
+      "updated_at": "2026-12-05T11:00:00Z",
+      "first_published": "2026-12-05T11:00:00Z",
+      "application_deadline": null,
+      "requisition_id": "See Opening ID",
+      "location": { "name": "Remote - United States" },
+      "absolute_url": "https://boards.greenhouse.io/examplerobotics/jobs/7000003",
+      "language": "en",
+      "company_name": "Example Robotics, Inc.",
+      "metadata": [],
+      "content": "&lt;p&gt;Help customers get the most out of their fleet. The salary range for this role is $55,000 - $68,000 per year.&lt;/p&gt;",
+      "departments": [],
+      "offices": [],
+      "pay_input_ranges": []
+    }
+  ],
+  "meta": { "total": 3 }
+}

@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "job_id": "A-17",
+      "Job Title": "Marketing Co-op",
+      "company_name": "Harbor & Vine LLC",
+      "city": "Portland",
+      "state": "OR",
+      "country": "USA",
+      "date_posted": "11/20/2026",
+      "closing_date": "01/31/2027",
+      "salary": "$22 - $26 / hour",
+      "job_type": "Co-op",
+      "link": "harborandvine.test/jobs/a-17?fbclid=xyz",
+      "details": "Support campaigns for our spring catalogue.\nYou will work with the brand team on copy, photography shoots and email scheduling across a 16 week term."
+    },
+    {
+      "job_id": "A-18",
+      "Job Title": "Warehouse Associate",
+      "company_name": "Harbor & Vine LLC",
+      "location": { "city": "Reno", "state": "Nevada" },
+      "date_posted": "2026-12-10",
+      "salary_min": 41000,
+      "salary_max": 47000,
+      "currency": "usd",
+      "job_type": "Full-time",
+      "remote": "no",
+      "link": "https://harborandvine.test/jobs/a-18",
+      "details": "Pick, pack and ship orders from our Reno distribution centre. Day shift, Monday to Friday, with paid training."
+    }
+  ]
+}

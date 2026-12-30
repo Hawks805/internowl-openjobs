@@ -1,0 +1,74 @@
+[
+  {
+    "id": "0a1b2c3d-1111-4222-8333-444455556666",
+    "text": "Data Analyst Intern",
+    "categories": {
+      "commitment": "Internship",
+      "department": "Analytics",
+      "location": "New York, NY",
+      "team": "Growth Analytics",
+      "allLocations": ["New York, NY", "Chicago, IL"]
+    },
+    "country": "US",
+    "workplaceType": "onsite",
+    "createdAt": 1793620800000,
+    "hostedUrl": "https://jobs.lever.co/northwind-labs/0a1b2c3d-1111-4222-8333-444455556666",
+    "applyUrl": "https://jobs.lever.co/northwind-labs/0a1b2c3d-1111-4222-8333-444455556666/apply",
+    "opening": "",
+    "openingPlain": "",
+    "description": "<div>Northwind Labs helps retailers forecast demand.</div><div><br></div><div>Join us for a summer of real analysis work.</div>",
+    "descriptionPlain": "Northwind Labs helps retailers forecast demand.\n\nJoin us for a summer of real analysis work.",
+    "lists": [
+      {
+        "text": "What you will do",
+        "content": "<li>Build dashboards</li><li>Query large datasets with SQL</li>"
+      },
+      {
+        "text": "What we look for",
+        "content": "<li>Pursuing a degree in a quantitative field</li><li>Curiosity</li>"
+      }
+    ],
+    "additional": "<div>Northwind Labs is an equal opportunity employer.</div>",
+    "additionalPlain": "Northwind Labs is an equal opportunity employer.",
+    "salaryRange": { "currency": "USD", "interval": "per-hour-wage", "min": 28, "max": 34 }
+  },
+  {
+    "id": "0a1b2c3d-7777-4888-8999-aaaabbbbcccc",
+    "text": "Staff Backend Engineer",
+    "categories": {
+      "commitment": "Regular Full Time (Salary)",
+      "department": "Engineering",
+      "location": "Berlin",
+      "team": "Platform",
+      "allLocations": ["Berlin"]
+    },
+    "country": "DE",
+    "workplaceType": "hybrid",
+    "createdAt": 1790000000000,
+    "hostedUrl": "https://jobs.lever.co/northwind-labs/0a1b2c3d-7777-4888-8999-aaaabbbbcccc",
+    "applyUrl": "https://jobs.lever.co/northwind-labs/0a1b2c3d-7777-4888-8999-aaaabbbbcccc/apply",
+    "description": "<div>Own the services behind our forecasting engine.</div>",
+    "descriptionPlain": "Own the services behind our forecasting engine.",
+    "lists": [],
+    "additional": "",
+    "additionalPlain": "",
+    "salaryRange": { "currency": "EUR", "interval": "per-year-salary", "min": 95000, "max": 120000 }
+  },
+  {
+    "id": "0a1b2c3d-dddd-4eee-8fff-000011112222",
+    "text": "Office Coordinator (Part-Time)",
+    "categories": { "location": "Toronto, ON", "team": "Operations" },
+    "country": "CA",
+    "workplaceType": "unspecified",
+    "createdAt": 1791000000000,
+    "hostedUrl": "https://jobs.lever.co/northwind-labs/0a1b2c3d-dddd-4eee-8fff-000011112222",
+    "applyUrl": "https://jobs.lever.co/northwind-labs/0a1b2c3d-dddd-4eee-8fff-000011112222/apply",
+    "description": "",
+    "descriptionPlain": "Keep our Toronto office running smoothly, three days a week.",
+    "lists": [],
+    "additional": "",
+    "additionalPlain": "",
+    "salaryDescription": "<div>CA$24 - CA$28 per hour</div>",
+    "salaryDescriptionPlain": "CA$24 - CA$28 per hour"
+  }
+]
