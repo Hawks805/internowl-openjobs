@@ -1,0 +1,19 @@
+# The "files" field in package.json is the allow-list for the published
+# package. This file is a second line of defence in case that field changes.
+src/
+tests/
+bench/
+examples/
+docs/
+coverage/
+.github/
+*.tgz
+.env
+.env.*
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+eslint.config.js
+.prettierrc.json
+.prettierignore
+.editorconfig
